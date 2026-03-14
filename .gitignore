@@ -1,0 +1,45 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables sensibles
+.env
+.env.*
+!.env.example
+
+# Credenciales y tokens de Google
+credentials.json
+token.json
+client_secret_*.json
+
+# Logs
+*.log
+log_agente.txt
+reporte_automatico.log
+
+# Archivos generados
+*.xlsx
+*.csv~
+*.tmp
+*.bak
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos del sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Gemini / MCP temporales
+.gemini/tmp/
